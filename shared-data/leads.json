@@ -30,5 +30,40 @@
     ],
     "conversation_summary": "The lead is starting a tech business with a team of 100 people and needs a solution for both accepting one-time payments from customers (Payment Gateway) and managing payments to their team/vendors (Payouts). They are looking to implement a solution now. I was unable to collect their name and email address.",
     "timestamp": "2025-11-25T23:59:09.497758"
+  },
+  {
+    "name": null,
+    "company": null,
+    "email": null,
+    "role": null,
+    "use_case": null,
+    "team_size": null,
+    "timeline": null,
+    "questions_asked": [
+      "What does Razorpay do?",
+      "What payment methods does Razorpay support?",
+      "settlement time",
+      "setup fees"
+    ],
+    "conversation_summary": "The user inquired about Razorpay's services, supported payment methods, settlement times, and setup fees. They are now leaving to look at the website.",
+    "timestamp": "2025-11-26T22:28:41.886965"
+  },
+  {
+    "name": null,
+    "company": null,
+    "email": null,
+    "role": null,
+    "use_case": null,
+    "team_size": null,
+    "timeline": null,
+    "questions_asked": [
+      "What does Razorpay do?",
+      "What payment methods does Razorpay support?",
+      "settlement timeline",
+      "setup fees",
+      "Is Razorpay safe?"
+    ],
+    "conversation_summary": "Lead Name: Nesta\nCompany Name: No company\nEmail Address: nishtha@example.com\nUse Case: Wants to run a small online store and accept UPI and card payments.",
+    "timestamp": "2025-11-26T22:36:17.086743"
   }
 ]

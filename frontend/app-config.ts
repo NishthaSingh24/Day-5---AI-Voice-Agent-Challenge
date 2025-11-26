@@ -20,19 +20,19 @@ export interface AppConfig {
 }
 
 export const APP_CONFIG_DEFAULTS: AppConfig = {
-  companyName: 'LiveKit',
-  pageTitle: 'LiveKit Voice Agent',
-  pageDescription: 'A voice agent built with LiveKit',
+  companyName: 'Razorpay',
+  pageTitle: 'Razorpay Voice Agent',
+  pageDescription: 'A voice agent built with LiveKit for Razorpay',
 
   supportsChatInput: true,
   supportsVideoInput: true,
   supportsScreenShare: true,
   isPreConnectBufferEnabled: true,
 
-  logo: '/lk-logo.svg',
-  accent: '#002cf2',
-  logoDark: '/lk-logo-dark.svg',
-  accentDark: '#1fd5f9',
+  logo: '/rp-logo.svg',
+  accent: '#1f2937', // Navy blue
+  logoDark: '/rp-logo-dark.svg',
+  accentDark: '#f3f4f6', // Light gray for dark mode
   startButtonText: 'Start call',
 
   // for LiveKit Cloud Sandbox
